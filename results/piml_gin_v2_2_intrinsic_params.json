@@ -1,0 +1,201 @@
+{
+  "model_name": "PIML-GIN Version 2.2",
+  "description": "Frozen five-seed production ensemble physical parameters trained on 462 verified ultrapure-water UV-A/TiO2 literature records (56 contaminants, 33 Bemis-Murcko scaffolds, 24 primary studies).",
+  "created_utc": "2026-12-05T02:31:38.959010Z",
+  "reference_conditions": {
+    "irradiance_mW_cm2": 3.5,
+    "dissolved_oxygen_mg_L": 9.0,
+    "wavelength_nm": "365-366",
+    "water_matrix": "ultrapure_water",
+    "catalyst_scope": "commercial_undoped_TiO2_slurries"
+  },
+  "global_screening_mode": {
+    "beta_I_bounds": [
+      0.0,
+      1.0
+    ],
+    "recommended_use": "Zero-experiment preliminary treatability screening with 90% conformal uncertainty intervals",
+    "conformal_q90_study_cv": 5.1141,
+    "conformal_q90_scaffold_cv": 5.5304,
+    "learned_parameters_mean": {
+      "log10_KC0": -4.88283,
+      "n_C": 0.64642,
+      "beta_I": 0.10007,
+      "log10_a_opt": 1.20668,
+      "log10_b_sh": -2.63861,
+      "log10_do0": -0.95546,
+      "log10_KO2": 0.59041,
+      "log10_eps_rut": -1.04722,
+      "eta_an": 0.72101,
+      "gamma_eta": 0.32288,
+      "c_div": -0.12051,
+      "c_conf": 0.03576,
+      "b0": -0.9199
+    },
+    "learned_parameters_std": {
+      "log10_KC0": 0.01843,
+      "n_C": 0.0232,
+      "beta_I": 0.03703,
+      "log10_a_opt": 0.15192,
+      "log10_b_sh": 0.12465,
+      "log10_do0": 0.23312,
+      "log10_KO2": 0.1038,
+      "log10_eps_rut": 0.05992,
+      "eta_an": 0.05716,
+      "gamma_eta": 0.00891,
+      "c_div": 0.00375,
+      "c_conf": 0.02216,
+      "b0": 0.0761
+    },
+    "decoded_physical_values": {
+      "K_C0_mol_L": 1.3097e-05,
+      "n_C_dimensionless": 0.6464,
+      "beta_I_dimensionless": 0.1001,
+      "a_opt_L_per_g_cm": 16.095,
+      "tau_99pct_absorption_g_cm_per_L": 0.2861,
+      "b_sh_L_per_g_cm": 0.002298,
+      "K_O2_mg_per_L": 3.894,
+      "C_O2_0_anoxic_mg_per_L": 0.1108,
+      "rutile_to_anatase_activity_pct": 8.97,
+      "eta_an_dimensionless": 0.721,
+      "gamma_eta_dimensionless": 0.3229,
+      "c_div_log10_per_step": -0.1205,
+      "c_div_rate_change_pct_per_step": -24.23,
+      "c_conf_log10_shift": 0.0358,
+      "c_conf_rate_gain_pct": 8.58,
+      "b0_log10_min_1": -0.9199,
+      "k_ref_min_1_at_I3p5_DO9": 0.1203
+    }
+  },
+  "intrinsic_kinetic_mode": {
+    "beta_I_bounds": [
+      0.5,
+      1.0
+    ],
+    "recommended_use": "Single-point calibrated continuous kinetic regression and mechanistic reactor modeling",
+    "conformal_q90_study_cv": 6.7626,
+    "conformal_q90_scaffold_cv": 4.0534,
+    "learned_parameters_mean": {
+      "log10_KC0": -4.89725,
+      "n_C": 0.63888,
+      "beta_I": 0.73799,
+      "log10_a_opt": 1.36158,
+      "log10_b_sh": -2.55207,
+      "log10_do0": -1.1313,
+      "log10_KO2": 0.52722,
+      "log10_eps_rut": -1.1276,
+      "eta_an": 0.75572,
+      "gamma_eta": 0.33452,
+      "c_div": -0.12325,
+      "c_conf": 0.04495,
+      "b0": -0.95263
+    },
+    "learned_parameters_std": {
+      "log10_KC0": 0.03529,
+      "n_C": 0.02695,
+      "beta_I": 0.03969,
+      "log10_a_opt": 0.09344,
+      "log10_b_sh": 0.1035,
+      "log10_do0": 0.12717,
+      "log10_KO2": 0.1144,
+      "log10_eps_rut": 0.02574,
+      "eta_an": 0.0638,
+      "gamma_eta": 0.02393,
+      "c_div": 0.00538,
+      "c_conf": 0.02236,
+      "b0": 0.10723
+    },
+    "decoded_physical_values": {
+      "K_C0_mol_L": 1.2669e-05,
+      "n_C_dimensionless": 0.6389,
+      "beta_I_dimensionless": 0.738,
+      "a_opt_L_per_g_cm": 22.992,
+      "tau_99pct_absorption_g_cm_per_L": 0.2003,
+      "b_sh_L_per_g_cm": 0.002805,
+      "K_O2_mg_per_L": 3.367,
+      "C_O2_0_anoxic_mg_per_L": 0.0739,
+      "rutile_to_anatase_activity_pct": 7.45,
+      "eta_an_dimensionless": 0.7557,
+      "gamma_eta_dimensionless": 0.3345,
+      "c_div_log10_per_step": -0.1232,
+      "c_div_rate_change_pct_per_step": -24.71,
+      "c_conf_log10_shift": 0.0449,
+      "c_conf_rate_gain_pct": 10.9,
+      "b0_log10_min_1": -0.9526,
+      "k_ref_min_1_at_I3p5_DO9": 0.1115
+    }
+  },
+  "out_of_fold_validation_summary": {
+    "regression_global_screening": {
+      "scaffold_cv_R2_kapp": 0.448,
+      "scaffold_cv_RMSE_log10": 0.427,
+      "scaffold_cv_R2_kF": 0.755,
+      "study_cv_R2_kapp": 0.415,
+      "study_cv_RMSE_log10": 0.44,
+      "study_cv_R2_kF": 0.741,
+      "measured_optical_path_only_R2_scaffold_study": [
+        0.482,
+        0.46
+      ],
+      "dilute_slurry_RMSE_scaffold_study": [
+        0.606,
+        0.641
+      ]
+    },
+    "treatability_screening_uncalibrated": {
+      "one_hour_90pct_removal_AUC_scaffold_study": [
+        0.8,
+        0.772
+      ],
+      "one_hour_90pct_removal_AUC_in_domain_study": 0.804,
+      "one_hour_90pct_removal_balanced_accuracy_scaffold_study": [
+        0.715,
+        0.725
+      ],
+      "recalcitrant_vs_treatable_AUC_scaffold_study": [
+        0.825,
+        0.798
+      ],
+      "rapid_degradation_AUC_scaffold_study": [
+        0.846,
+        0.847
+      ],
+      "three_tier_extreme_misclassification_pct": 0.22
+    },
+    "single_point_calibrated_intrinsic_mode": {
+      "within_reactor_R2_scaffold_study": [
+        0.537,
+        0.535
+      ],
+      "within_reactor_RMSE_log10_scaffold_study": [
+        0.309,
+        0.31
+      ],
+      "within_factor_of_2_pct_scaffold_study": [
+        75.3,
+        73.6
+      ],
+      "geometric_mean_fold_error_study": 1.66
+    },
+    "conformal_90pct_empirical_coverage_pct_scaffold_study": [
+      87.0,
+      89.2
+    ],
+    "automatic_differentiation_compliance_pct": 100.0
+  },
+  "parameter_definitions_and_units": {
+    "log10_KC0": "Base-10 logarithm of baseline Langmuir-Hinshelwood half-saturation concentration (mol L^-1)",
+    "n_C": "Langmuir-Freundlich surface heterogeneity exponent (dimensionless)",
+    "beta_I": "Photochemical irradiance scaling exponent (dimensionless)",
+    "log10_a_opt": "Base-10 logarithm of effective UV-A Beer-Lambert extinction coefficient (L g^-1 cm^-1)",
+    "log10_b_sh": "Base-10 logarithm of high-loading turbidity shielding coefficient (L g^-1 cm^-1)",
+    "log10_KO2": "Base-10 logarithm of dissolved oxygen half-saturation constant (mg L^-1)",
+    "log10_do0": "Base-10 logarithm of residual anoxic oxidation scale (mg L^-1)",
+    "log10_eps_rut": "Base-10 logarithm of pure rutile to pure anatase intrinsic activity ratio (dimensionless)",
+    "eta_an": "Mixed-phase anatase-rutile transition exponent (dimensionless)",
+    "gamma_eta": "Irradiated volume efficiency scaling exponent (dimensionless)",
+    "c_div": "Geometric beam-divergence shift per dimension: planar 0, cylindrical 1, point 2 (log10 units)",
+    "c_conf": "Internal lamp back-scattering confinement shift for immersed reactors (log10 units)",
+    "b0": "Reference logarithmic rate constant intercept at I = 3.5 mW cm^-2 and DO = 9 mg L^-1 (log10 min^-1)"
+  }
+}

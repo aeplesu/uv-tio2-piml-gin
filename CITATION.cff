@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, trained model, or interactive web application, please cite the accompanying manuscript and Zenodo archive."
+type: software
+title: "Physics-Informed Graph Neural Networks with Radiative Geometry for UV-A/TiO2 Photocatalytic Water Treatment: Anti-Leakage Benchmarking, Treatability Screening, and Intrinsic Kinetics"
+version: 1.0.0
+date-released: 2026-12-09
+license: MIT
+authors:
+  - family-names: "Plesu Popescu"
+    given-names: "Alexandra E."
+    affiliation: "Department of Chemical Engineering and Analytical Chemistry, and Institute of Theoretical and Computational Chemistry, Universitat de Barcelona, Spain"
+  - family-names: "Bonet i Ruiz"
+    given-names: "Jordi"
+    affiliation: "Department of Chemical Engineering and Analytical Chemistry, Universitat de Barcelona, Spain"
+keywords:
+  - heterogeneous photocatalysis
+  - titanium dioxide
+  - physics-informed machine learning
+  - graph neural networks
+  - water treatment
+  - conformal prediction
+  - radiative geometry

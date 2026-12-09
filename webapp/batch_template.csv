@@ -1,0 +1,4 @@
+compound_name,SMILES,C0_mg_L,TiO2_g_L,optical_path_cm,irradiance_mW_cm2,pH,pH_PZC,pKa_dominant,T_C,DO_mg_L,anatase_frac,BET_m2_g,crystallite_nm,lamp_class,eta_geom,div_exp,is_internal
+4-Nitrophenol,O=[N+]([O-])c1ccc(O)cc1,10.0,1.0,1.5,3.5,6.0,6.25,7.15,25.0,9.0,0.80,50.0,21.0,LP_Fluorescent,1.0,1.0,0
+Sulfamethoxazole,Cc1cc(NS(=O)(=O)c2ccc(N)cc2)no1,10.0,0.5,1.0,5.2,6.0,6.25,5.60,25.0,9.0,0.80,50.0,21.0,LP_Fluorescent,0.84,1.0,1
+Ibuprofen_Example,CC(C)Cc1ccc(C(C)C(=O)O)cc1,5.0,1.0,1.5,3.5,6.5,6.25,4.91,25.0,9.0,0.80,50.0,21.0,UV_LED,1.0,0.0,0
