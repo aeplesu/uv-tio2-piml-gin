@@ -2,7 +2,7 @@
 
 Official public dataset, trained production model, exported intrinsic kinetic parameters, out-of-fold validation predictions, and containerized interactive web application accompanying:
 
-> **Plesu Popescu, A. E.; Bonet i Ruiz, J.; et al.**  
+> **Plesu Popescu, A. E.; Bonet Ruiz, J.; Cabello, R.; Troyano, C.; Villoria Vázquez de Parga, N.; Comes Raig, V.**  
 > *Physics-Informed Graph Neural Networks with Radiative Geometry for UV-A/TiO₂ Photocatalytic Water Treatment: Anti-Leakage Benchmarking, Treatability Screening, and Intrinsic Kinetics.*  
 > Computational Research Team, Department of Chemical Engineering and Analytical Chemistry, Universitat de Barcelona, Spain.
 
